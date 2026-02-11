@@ -1,0 +1,24 @@
+
+{% extends '_base.html' %}
+{% block title %}{{ 'Editar' if post else 'Nuevo' }} artículo – Admin{% endblock %}
+{% block content %}
+<h2>{{ 'Editar' if post else 'Nuevo' }} artículo</h2>
+<form method="post" enctype="multipart/form-data" class="form">
+  <label>Título</label>
+  <input type="text" name="title" value="{{ post.title if post else '' }}" required>
+
+  <label>Contenido (HTML permitido)</label>
+  <textarea name="content" rows="12" required>{{ post.content if post else '' }}</textarea>
+
+  <label>Imagen de portada</label>
+  <input type="file" name="cover" accept="image/*">
+
+  <label class="checkbox">
+    <input type="checkbox" name="published" {% if post and post.published %}checked{% else %}checked{% endif %}>
+    Publicado
+  </label>
+
+  <button class="btn" type="submit">Guardar</button>
+  <a class="btn secondary" href="{{ url_for('admin_dashboard') }}">Cancelar</a>
+</form>
+{% endblock %}

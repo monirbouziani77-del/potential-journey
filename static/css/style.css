@@ -1,0 +1,34 @@
+
+:root{--bg:#0b0f10;--panel:#0f1316;--green:#0faf6e;--gold:#ffc857;--text:#fff;--muted:#a9b1b7}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial;background:var(--bg);color:var(--text)}
+.container{max-width:1100px;margin:0 auto;padding:0 16px}
+.site-header{background:#0b1c12;border-bottom:1px solid #132028}
+.site-header h1{margin:0;padding:16px 0;font-size:22px}
+.site-header a{color:var(--text);text-decoration:none}
+.site-header nav{display:flex;gap:16px;padding-bottom:12px}
+.site-header nav a{color:var(--gold)}
+.site-footer{margin-top:40px;background:#0b1c12;padding:20px 0;color:var(--muted)}
+.flash-wrapper{margin:16px 0}
+.flash{padding:10px;border-radius:8px;margin-bottom:8px}
+.flash.success{background:#0c3b29}
+.flash.info{background:#0c1d3b}
+.flash.warning{background:#3b2f0c}
+.flash.danger{background:#3b0c0c}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid #141a1f;border-radius:12px;overflow:hidden}
+.card img{width:100%;height:160px;object-fit:cover}
+.card h3{margin:14px 14px 6px}
+.card p{margin:0 14px 14px;color:var(--muted)}
+.btn{display:inline-block;background:var(--green);color:#06130d;padding:10px 14px;border-radius:8px;font-weight:700;border:none;text-decoration:none}
+.btn.secondary{background:#1d2a33;color:#e2e8f0}
+.btn.danger{background:#7a1d1d;color:#fff}
+.btn.small{padding:6px 10px;font-size:90%}
+.table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:12px;overflow:hidden}
+.table th,.table td{padding:12px;border-bottom:1px solid #141a1f;text-align:left}
+.table thead{background:#12181c}
+.form{display:grid;gap:12px;max-width:800px}
+.form input[type=text],.form input[type=email],.form input[type=password],.form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #1c2630;background:#12181c;color:#fff}
+.form .checkbox{display:flex;align-items:center;gap:8px}
+.post .hero{width:100%;max-height:420px;object-fit:cover;border-radius:12px;margin:10px 0 16px}
+.admin-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}

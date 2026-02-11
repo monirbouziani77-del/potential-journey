@@ -1,0 +1,13 @@
+
+{% extends '_base.html' %}
+{% block title %}{{ post.title }} – Arabe Food{% endblock %}
+{% block content %}
+<article class="post">
+  <h1>{{ post.title }}</h1>
+  {% if post.cover_image %}
+  <img class="hero" src="{{ post.cover_image }}" alt="{{ post.title }}">
+  {% endif %}
+  <p class="meta">Publicado: {{ post.created_at.strftime('%d/%m/%Y') }}</p>
+  <div class="content">{{ post.content|safe }}</div>
+</article>
+{% endblock %}

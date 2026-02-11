@@ -1,0 +1,21 @@
+
+{% extends '_base.html' %}
+{% block title %}Arabe Food – Blog Halal Mundial{% endblock %}
+{% block content %}
+<h2>Últimos artículos</h2>
+<div class="grid">
+  {% for p in posts %}
+    <article class="card">
+      {% if p.cover_image %}
+      <img src="{{ p.cover_image }}" alt="{{ p.title }}">
+      {% endif %}
+      <h3><a href="{{ url_for('post_detail', slug=p.slug) }}">{{ p.title }}</a></h3>
+      <p class="meta">Publicado: {{ p.created_at.strftime('%d/%m/%Y') }}</p>
+      <p>{{ p.content[:160] }}...</p>
+      <a class="btn" href="{{ url_for('post_detail', slug=p.slug) }}">Leer más</a>
+    </article>
+  {% else %}
+    <p>Aún no hay artículos publicados.</p>
+  {% endfor %}
+</div>
+{% endblock %}
